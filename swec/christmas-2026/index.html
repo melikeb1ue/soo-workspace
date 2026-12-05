@@ -1,0 +1,734 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>SWEC Christmas Party 2026</title>
+<meta name="description" content="SWEC 크리스마스 파티에 초대합니다. 12/22(화) 오후 7시, 바인더스.">
+<meta property="og:title" content="SWEC Christmas Party · 12.22 TUE">
+<meta property="og:description" content="1년 동안 가장 사랑받은 와인과 위스키, 크리스마스 파티 푸드와 함께하는 밤.">
+<meta name="theme-color" content="#0b0b0c">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Pinyon+Script&family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&family=Montserrat:wght@300;400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+<style>
+/* =========================================================
+   모임마다 바꿀 내용은 아래 <script> 맨 위 EVENT 설정만 고치면 됩니다.
+   ========================================================= */
+:root{
+  --black:#0b0b0c;
+  --ink:#151517;
+  --red:#7a0f1c;
+  --red-deep:#4a0710;
+  --red-bright:#b3162b;
+  --white:#f7f5f2;
+  --ivory:#efece7;
+  --silver:#c9cbcf;
+  --silver-dark:#8d9096;
+  --silver-grad:linear-gradient(135deg,#f4f4f5 0%,#b9bcc2 28%,#ffffff 50%,#9ea2a9 72%,#e9eaec 100%);
+  --sans:'Pretendard Variable',Pretendard,-apple-system,BlinkMacSystemFont,'Apple SD Gothic Neo',sans-serif;
+  --en:'Montserrat','Pretendard Variable',sans-serif;
+  --script:'Pinyon Script',cursive;
+  --serif:'Cormorant Garamond',serif;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{
+  font-family:var(--sans);
+  background:#050506;
+  color:var(--white);
+  overflow-x:hidden;
+  -webkit-font-smoothing:antialiased;
+  word-break:keep-all;
+}
+.page{max-width:480px;margin:0 auto;position:relative;background:var(--black);overflow:hidden;box-shadow:0 0 80px rgba(0,0,0,.6)}
+img,svg{display:block}
+a{color:inherit}
+
+/* ---------- 눈 캔버스 ---------- */
+#snow{position:fixed;inset:0;width:100%;height:100%;pointer-events:none;z-index:40}
+
+/* ---------- 공통 ---------- */
+section{position:relative;padding:88px 28px;overflow:hidden}
+.eyebrow{font-family:var(--en);font-size:10.5px;letter-spacing:.42em;text-transform:uppercase;color:var(--silver);font-weight:500}
+.script{font-family:var(--script);font-weight:400;line-height:1}
+.silver-text{background:var(--silver-grad);-webkit-background-clip:text;background-clip:text;color:transparent}
+.divider{display:flex;align-items:center;gap:12px;justify-content:center;margin:26px auto;color:var(--silver)}
+.divider::before,.divider::after{content:"";height:1px;width:56px;background:linear-gradient(90deg,transparent,var(--silver),transparent)}
+.reveal{opacity:0;transform:translateY(26px);transition:opacity 1.1s ease,transform 1.1s ease}
+.reveal.in{opacity:1;transform:none}
+
+/* ---------- 반짝이는 참(charm) ---------- */
+.charm{position:absolute;pointer-events:none;z-index:2;color:#e9eaec;filter:drop-shadow(0 0 4px rgba(255,255,255,.75));animation:twinkle var(--d,3.2s) ease-in-out infinite;animation-delay:var(--delay,0s)}
+.charm svg{width:100%;height:100%}
+.charm.red{color:#c3283c;filter:drop-shadow(0 0 5px rgba(255,80,100,.6))}
+@keyframes twinkle{
+  0%,100%{opacity:.35;transform:scale(.85) rotate(0deg)}
+  45%{opacity:1;transform:scale(1.08) rotate(6deg)}
+  55%{opacity:.9;transform:scale(1) rotate(-4deg)}
+}
+.glint{position:absolute;width:3px;height:3px;border-radius:50%;background:#fff;box-shadow:0 0 6px 2px rgba(255,255,255,.8);pointer-events:none;animation:glint var(--d,2.4s) ease-in-out infinite;animation-delay:var(--delay,0s);z-index:2}
+@keyframes glint{0%,100%{opacity:0;transform:scale(.3)}50%{opacity:1;transform:scale(1.2)}}
+
+/* ---------- HERO ---------- */
+.hero{
+  min-height:100svh;padding:64px 24px 90px;text-align:center;display:flex;flex-direction:column;align-items:center;
+  background:
+    radial-gradient(120% 70% at 50% 38%,rgba(150,18,36,.55) 0%,rgba(74,7,16,.7) 45%,rgba(11,11,12,1) 100%),
+    repeating-linear-gradient(90deg,rgba(0,0,0,.28) 0 18px,rgba(255,255,255,.03) 26px,rgba(0,0,0,.25) 38px),
+    var(--red-deep);
+}
+.hero::after{content:"";position:absolute;inset:auto 0 0 0;height:140px;background:linear-gradient(transparent,var(--black));pointer-events:none}
+.hero .top{display:flex;justify-content:space-between;width:100%;font-family:var(--en);font-size:10px;letter-spacing:.3em;color:var(--silver);font-weight:500}
+.monogram{width:44px;height:44px;border:1px solid rgba(201,203,207,.6);border-radius:50%;display:grid;place-items:center;font-family:var(--serif);font-size:15px;letter-spacing:.05em;margin:22px auto 0;color:#fff}
+.hero h1{margin-top:40px;position:relative}
+.hero h1 .script{display:block;font-size:84px;color:#fff;text-shadow:0 0 22px rgba(255,255,255,.35);transform:rotate(-4deg);margin-left:-6px}
+.hero h1 .party{display:block;font-family:var(--en);font-weight:500;font-size:26px;letter-spacing:.55em;margin-top:6px;padding-left:.55em}
+.invite-word{font-family:var(--serif);font-size:15px;letter-spacing:.5em;margin-top:18px;color:var(--silver);padding-left:.5em}
+.invite-word i{font-family:var(--script);font-style:normal;font-size:26px;letter-spacing:0;color:#fff;margin:0 2px;position:relative;top:4px}
+.coupe{width:210px;height:250px;margin:24px auto 0;position:relative;z-index:3}
+.coupe .bubble{animation:rise 3.6s ease-in infinite}
+@keyframes rise{0%{transform:translateY(0);opacity:0}15%{opacity:.9}100%{transform:translateY(-42px);opacity:0}}
+.hero .when{font-family:var(--en);font-size:13px;letter-spacing:.32em;margin-top:8px;font-weight:500}
+.hero .where{font-family:var(--serif);font-style:italic;font-size:17px;color:var(--silver);margin-top:8px;letter-spacing:.06em}
+.scroll-hint{position:absolute;bottom:28px;left:50%;transform:translateX(-50%);font-family:var(--en);font-size:9px;letter-spacing:.4em;color:var(--silver-dark);z-index:3;display:flex;flex-direction:column;align-items:center;gap:8px}
+.scroll-hint span{width:1px;height:34px;background:linear-gradient(var(--silver),transparent);animation:drip 2s ease-in-out infinite}
+@keyframes drip{0%{transform:scaleY(0);transform-origin:top}50%{transform:scaleY(1);transform-origin:top}51%{transform-origin:bottom}100%{transform:scaleY(0);transform-origin:bottom}}
+
+/* ---------- INVITE ---------- */
+.invite{text-align:center;background:var(--black)}
+.invite .script{font-size:54px;color:#fff;margin-top:14px}
+.invite h2{font-size:23px;font-weight:600;margin-top:20px;letter-spacing:-.01em;line-height:1.45}
+.invite p{font-size:14.5px;line-height:1.85;color:#cfcfd2;margin-top:18px;font-weight:300}
+.ticket{
+  margin:38px auto 0;max-width:330px;border-radius:14px;padding:26px 22px;position:relative;
+  background:linear-gradient(160deg,#1b1b1e,#0f0f11);border:1px solid rgba(201,203,207,.28);
+}
+.ticket::before,.ticket::after{content:"";position:absolute;top:50%;width:18px;height:18px;border-radius:50%;background:var(--black);transform:translateY(-50%);border:1px solid rgba(201,203,207,.28)}
+.ticket::before{left:-10px;clip-path:inset(0 0 0 50%)}
+.ticket::after{right:-10px;clip-path:inset(0 50% 0 0)}
+.ticket .row{display:flex;justify-content:space-between;font-size:13px;padding:7px 0;border-bottom:1px dashed rgba(201,203,207,.18)}
+.ticket .row:last-child{border:0}
+.ticket .row b{font-family:var(--en);font-weight:500;font-size:10.5px;letter-spacing:.25em;color:var(--silver-dark)}
+
+/* ---------- ABOUT SWEC ---------- */
+.about{background:linear-gradient(180deg,var(--black) 0%,#141416 100%);text-align:center}
+.about .logo{font-family:var(--serif);font-size:58px;font-weight:600;letter-spacing:.16em;padding-left:.16em;margin-top:18px}
+.about .script{font-size:30px;color:var(--silver);margin-top:-2px}
+.about p{font-size:15px;line-height:1.9;color:#d7d7da;margin-top:26px;font-weight:300}
+.about p strong{color:#fff;font-weight:600}
+.chips{display:flex;justify-content:center;flex-wrap:wrap;gap:8px;margin-top:28px}
+.chip{font-size:12.5px;padding:8px 16px;border-radius:99px;border:1px solid rgba(201,203,207,.4);color:#e6e6e8;letter-spacing:.02em}
+.chip.on{background:var(--silver-grad);color:#1a1a1c;border-color:transparent;font-weight:600}
+.newbie{margin-top:34px;padding:20px 18px;border-radius:12px;background:rgba(122,15,28,.28);border:1px solid rgba(179,22,43,.45);font-size:14px;line-height:1.75;color:#f0e6e7}
+.newbie b{display:block;font-family:var(--en);font-size:10px;letter-spacing:.35em;color:#ff9aa8;margin-bottom:6px;font-weight:600}
+
+/* ---------- DETAILS (화이트 크리스마스) ---------- */
+.details{
+  background:radial-gradient(130% 60% at 50% 0%,#ffffff 0%,var(--ivory) 55%,#e3dfd9 100%);
+  color:#1a1a1c;text-align:center;padding-bottom:96px
+}
+.details .eyebrow{color:var(--silver-dark)}
+.details .script{font-size:56px;color:var(--red);margin-top:10px}
+.details h2{font-size:21px;font-weight:600;margin-top:12px}
+.details .charm{color:#9a9ca2;filter:drop-shadow(0 0 3px rgba(255,255,255,1)) drop-shadow(0 0 6px rgba(160,160,170,.6))}
+.details .charm.red{color:var(--red-bright)}
+.info{margin-top:34px;display:grid;gap:12px;text-align:left;position:relative;z-index:3}
+.card{background:rgba(255,255,255,.78);backdrop-filter:blur(6px);-webkit-backdrop-filter:blur(6px);border:1px solid rgba(141,144,150,.28);border-radius:14px;padding:18px 18px 18px 20px;display:flex;gap:16px;align-items:flex-start;box-shadow:0 10px 30px -18px rgba(60,40,40,.35)}
+.card .k{flex:0 0 58px;font-family:var(--en);font-size:10px;letter-spacing:.28em;color:var(--red);font-weight:600;padding-top:4px}
+.card .v{font-size:15.5px;font-weight:600;line-height:1.5}
+.card .v small{display:block;font-size:13px;color:#5d5d63;font-weight:400;margin-top:4px;line-height:1.65}
+.menu{margin-top:26px;padding:26px 20px;border-radius:16px;background:#141416;color:var(--white);position:relative;z-index:3;text-align:center}
+.menu .script{font-size:38px;color:#fff;margin:0}
+.menu ul{list-style:none;margin-top:16px;display:grid;gap:10px}
+.menu li{font-size:14.5px;display:flex;align-items:center;justify-content:center;gap:10px}
+.menu li::before{content:"✦";color:var(--silver);font-size:10px}
+.menu p{font-size:13px;color:#b8b8bc;margin-top:14px;line-height:1.7}
+.friend{margin-top:14px;padding:20px 18px;border-radius:16px;border:1px dashed var(--red);background:rgba(122,15,28,.05);position:relative;z-index:3;text-align:left}
+.friend h3{font-size:15.5px;font-weight:700;color:var(--red);display:flex;align-items:center;gap:8px}
+.friend p{font-size:13.5px;line-height:1.75;margin-top:8px;color:#333}
+.friend p em{font-style:normal;font-weight:700;background:linear-gradient(transparent 62%,rgba(179,22,43,.18) 62%)}
+.share-btn{margin-top:14px;width:100%;padding:13px;border-radius:10px;border:1px solid #1a1a1c;background:transparent;font-family:var(--sans);font-size:14px;font-weight:600;color:#1a1a1c;cursor:pointer}
+
+/* ---------- 날아가는 썰매 ---------- */
+.sleigh-layer{position:absolute;inset:0;pointer-events:none;z-index:4;overflow:hidden}
+.sleigh{position:absolute;left:0;top:0;width:250px;opacity:0;filter:blur(1.6px);will-change:transform,opacity}
+.sleigh.fly{animation:fly 9s cubic-bezier(.45,.05,.55,.95) forwards}
+@keyframes fly{
+  0%{transform:translate(-280px,calc(var(--h) - 40px)) rotate(-18deg) scale(.7);opacity:0}
+  12%{opacity:.55}
+  80%{opacity:.5}
+  100%{transform:translate(calc(var(--w) + 40px),-160px) rotate(-26deg) scale(1.05);opacity:0}
+}
+.details .sleigh{filter:blur(1.3px) drop-shadow(0 0 5px rgba(90,95,105,.55)) drop-shadow(0 0 10px rgba(255,255,255,.9))}
+.trail{position:absolute;width:4px;height:4px;border-radius:50%;background:#fff;box-shadow:0 0 8px 2px rgba(200,205,215,.9);pointer-events:none;animation:trailfade 1.8s ease-out forwards;z-index:1}
+.details .trail{background:#b9bcc2;box-shadow:0 0 8px 2px rgba(255,255,255,1),0 0 3px 1px rgba(120,120,130,.6)}
+@keyframes trailfade{0%{opacity:1;transform:scale(1)}100%{opacity:0;transform:translateY(10px) scale(.2)}}
+
+/* ---------- FORM ---------- */
+.apply{background:
+  radial-gradient(120% 60% at 50% 0%,rgba(122,15,28,.55),transparent 70%),
+  var(--black);text-align:center}
+.apply .script{font-size:52px;color:#fff;margin-top:10px}
+.apply h2{font-size:21px;font-weight:600;margin-top:12px}
+.apply .lead{font-size:13.5px;color:#bdbdc1;margin-top:10px;line-height:1.7}
+form{position:relative;z-index:3;margin-top:32px;text-align:left;display:grid;gap:18px}
+.field label{display:block;font-size:13.5px;font-weight:600;margin-bottom:8px;color:#eee}
+.field label .req{color:#ff6b80;margin-left:3px}
+.field label .opt{color:var(--silver-dark);font-weight:400;font-size:12px;margin-left:4px}
+.field input{width:100%;padding:15px 16px;border-radius:10px;border:1px solid rgba(201,203,207,.3);background:rgba(255,255,255,.05);color:#fff;font-family:var(--sans);font-size:16px;outline:none;transition:border .2s,background .2s}
+.field input::placeholder{color:#77777d}
+.field input:focus{border-color:var(--silver);background:rgba(255,255,255,.09)}
+.field .hint{font-size:12.5px;margin-top:8px;color:#ff9aa8;line-height:1.6}
+.field .hint a{color:#fff;font-weight:600}
+.field.err input{border-color:#ff6b80}
+.field .msg{font-size:12px;color:#ff6b80;margin-top:6px;display:none}
+.field.err .msg{display:block}
+.agree{display:flex;gap:10px;align-items:flex-start;font-size:12.5px;color:#bdbdc1;line-height:1.6;cursor:pointer}
+.agree input{width:18px;height:18px;margin-top:2px;accent-color:var(--red-bright);flex:0 0 auto}
+.agree.err{color:#ff6b80}
+.submit{
+  margin-top:6px;width:100%;padding:18px;border:0;border-radius:12px;cursor:pointer;
+  background:var(--silver-grad);background-size:200% 200%;color:#121214;font-family:var(--sans);font-size:16.5px;font-weight:700;letter-spacing:.02em;
+  box-shadow:0 10px 30px -10px rgba(255,255,255,.35);animation:sheen 4s linear infinite
+}
+.submit:disabled{opacity:.6;cursor:wait}
+@keyframes sheen{0%{background-position:0% 50%}100%{background-position:200% 50%}}
+.form-error{font-size:13px;color:#ff6b80;text-align:center;min-height:18px}
+
+/* ---------- NOTICE ---------- */
+.notice{background:#101012;padding:56px 28px 130px}
+.notice h3{font-family:var(--en);font-size:11px;letter-spacing:.35em;color:var(--silver);font-weight:600}
+.notice ul{list-style:none;margin-top:16px;display:grid;gap:9px}
+.notice li{font-size:12.5px;line-height:1.7;color:#a9a9ae;padding-left:14px;position:relative}
+.notice li::before{content:"·";position:absolute;left:2px;color:var(--silver)}
+.footer{text-align:center;margin-top:46px}
+.footer .script{font-size:34px;color:var(--silver)}
+.footer a{display:inline-block;margin-top:10px;font-family:var(--en);font-size:12px;letter-spacing:.2em;color:#d9d9dc;text-decoration:none;border-bottom:1px solid rgba(201,203,207,.4);padding-bottom:3px}
+.footer small{display:block;margin-top:18px;font-family:var(--en);font-size:9.5px;letter-spacing:.3em;color:#5d5d63}
+
+/* ---------- 하단 고정 CTA ---------- */
+.cta{
+  position:fixed;left:50%;bottom:calc(16px + env(safe-area-inset-bottom));transform:translateX(-50%);
+  width:calc(100% - 32px);max-width:448px;z-index:50;transition:opacity .4s ease,transform .4s ease
+}
+.cta.hide{opacity:0;transform:translate(-50%,24px);pointer-events:none}
+.cta a{
+  display:flex;align-items:center;justify-content:center;gap:12px;padding:17px 20px;border-radius:999px;text-decoration:none;
+  background:linear-gradient(135deg,#8f1224,#5c0a15);color:#fff;font-weight:700;font-size:16px;
+  border:1px solid rgba(255,255,255,.35);box-shadow:0 14px 34px -10px rgba(122,15,28,.9),inset 0 1px 0 rgba(255,255,255,.25)
+}
+.cta .dday{font-family:var(--en);font-size:12.5px;font-weight:600;letter-spacing:.08em;padding:5px 11px;border-radius:99px;background:var(--silver-grad);color:#2a0a10}
+
+/* ---------- 완료 모달 ---------- */
+#confetti{position:fixed;inset:0;width:100%;height:100%;pointer-events:none;z-index:70}
+.modal{position:fixed;inset:0;z-index:60;display:none;align-items:center;justify-content:center;padding:22px;background:rgba(5,5,6,.78);backdrop-filter:blur(6px);-webkit-backdrop-filter:blur(6px)}
+.modal.open{display:flex;animation:fadein .4s ease}
+@keyframes fadein{from{opacity:0}to{opacity:1}}
+.sheet{width:100%;max-width:400px;border-radius:20px;padding:34px 24px 24px;text-align:center;position:relative;
+  background:linear-gradient(170deg,#1c1c1f,#0d0d0f);border:1px solid rgba(201,203,207,.35);box-shadow:0 30px 80px -20px rgba(0,0,0,.9);animation:pop .55s cubic-bezier(.2,1.4,.4,1)}
+@keyframes pop{from{transform:scale(.85);opacity:0}to{transform:none;opacity:1}}
+.sheet .script{font-size:46px;color:#fff}
+.sheet h3{font-size:19px;font-weight:700;margin-top:10px;line-height:1.5}
+.sheet .box{margin-top:18px;padding:16px;border-radius:12px;background:rgba(255,255,255,.05);border:1px solid rgba(201,203,207,.2);text-align:left}
+.sheet .box b{display:block;font-family:var(--en);font-size:10px;letter-spacing:.3em;color:var(--silver-dark);margin-bottom:6px;font-weight:600}
+.sheet .acct{display:flex;justify-content:space-between;align-items:center;gap:10px;font-size:15px;font-weight:600}
+.sheet .acct span small{display:block;font-size:12px;color:#a9a9ae;font-weight:400;margin-top:2px}
+.copy{flex:0 0 auto;border:1px solid rgba(201,203,207,.5);background:transparent;color:#fff;border-radius:8px;padding:8px 12px;font-size:12.5px;font-family:var(--sans);cursor:pointer}
+.step{font-size:14px;color:#ffb3bd;margin-top:18px;font-weight:600}
+.kakao{display:block;margin-top:12px;padding:16px;border-radius:12px;background:#fee500;color:#191600;text-decoration:none;font-weight:700;font-size:15.5px}
+.close{margin-top:12px;background:none;border:0;color:var(--silver-dark);font-size:13px;font-family:var(--sans);cursor:pointer;padding:8px}
+.toast{position:fixed;left:50%;bottom:100px;transform:translateX(-50%);background:#fff;color:#111;padding:10px 18px;border-radius:99px;font-size:13px;font-weight:600;z-index:80;opacity:0;transition:opacity .3s;pointer-events:none}
+.toast.show{opacity:1}
+
+@media (prefers-reduced-motion:reduce){
+  .charm,.glint,.coupe .bubble,.submit,.scroll-hint span{animation:none}
+  .sleigh{display:none}
+}
+</style>
+</head>
+<body>
+
+<!-- 참(charm) 아이콘 정의 -->
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <defs>
+    <linearGradient id="sv" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#ffffff"/><stop offset=".35" stop-color="#b9bcc2"/>
+      <stop offset=".55" stop-color="#ffffff"/><stop offset="1" stop-color="#8d9096"/>
+    </linearGradient>
+    <symbol id="i-star" viewBox="0 0 40 40"><path fill="currentColor" d="M20 0l2.6 14.2L34 6l-8.2 11.4L40 20l-14.2 2.6L34 34l-11.4-8.2L20 40l-2.6-14.2L6 34l8.2-11.4L0 20l14.2-2.6L6 6l11.4 8.2z"/></symbol>
+    <symbol id="i-spark" viewBox="0 0 40 40"><path fill="currentColor" d="M20 0c1.2 11 4 17.8 20 20-16 2.2-18.8 9-20 20-1.2-11-4-17.8-20-20 16-2.2 18.8-9 20-20z"/></symbol>
+    <symbol id="i-bauble" viewBox="0 0 40 48"><rect x="16" y="2" width="8" height="7" rx="1.5" fill="currentColor"/><circle cx="20" cy="28" r="17" fill="none" stroke="currentColor" stroke-width="2.2"/><path d="M6 24c9 5 19 5 28 0M7 33c8 4 18 4 26 0" fill="none" stroke="currentColor" stroke-width="1.4"/></symbol>
+    <symbol id="i-tree" viewBox="0 0 40 48"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" d="M20 3l9 13h-5l8 11h-6l9 12H5l9-12H8l8-11h-5z"/><path stroke="currentColor" stroke-width="2.4" d="M20 39v7"/></symbol>
+    <symbol id="i-icicle" viewBox="0 0 16 60"><path fill="currentColor" d="M3 0h10l-2 22-1.4 18L8 60l-1.6-20L5 22z"/></symbol>
+    <symbol id="i-bell" viewBox="0 0 40 44"><path fill="none" stroke="currentColor" stroke-width="2.2" stroke-linejoin="round" d="M20 4c-8 0-12 6-12 14v9l-4 7h32l-4-7v-9c0-8-4-14-12-14z"/><circle cx="20" cy="38" r="3.4" fill="currentColor"/></symbol>
+  </defs>
+</svg>
+
+<canvas id="snow"></canvas>
+<canvas id="confetti"></canvas>
+
+<main class="page">
+
+  <!-- ===== HERO ===== -->
+  <section class="hero" id="top">
+    <div class="top"><span data-ev="heroLeft">SWEC PRESENTS</span><span data-ev="heroRight">2026</span></div>
+    <div class="monogram">SW</div>
+
+    <h1 class="reveal">
+      <span class="script" data-ev="titleScript">Christmas</span>
+      <span class="party silver-text" data-ev="titleSans">PARTY</span>
+    </h1>
+    <div class="invite-word reveal">INVIT<i>A</i>TION</div>
+
+    <svg class="coupe reveal" viewBox="0 0 210 250" aria-hidden="true">
+      <defs>
+        <linearGradient id="glass" x1="0" y1="0" x2="1" y2="0">
+          <stop offset="0" stop-color="#ffffff" stop-opacity=".55"/><stop offset=".25" stop-color="#ffffff" stop-opacity=".12"/>
+          <stop offset=".7" stop-color="#ffffff" stop-opacity=".08"/><stop offset="1" stop-color="#ffffff" stop-opacity=".5"/>
+        </linearGradient>
+        <linearGradient id="wine" x1="0" y1="0" x2="0" y2="1">
+          <stop offset="0" stop-color="#c41f37"/><stop offset="1" stop-color="#5a0812"/>
+        </linearGradient>
+        <radialGradient id="cherry" cx=".35" cy=".35" r=".7"><stop offset="0" stop-color="#ff7186"/><stop offset=".5" stop-color="#a8001b"/><stop offset="1" stop-color="#3d0008"/></radialGradient>
+      </defs>
+      <!-- liquid -->
+      <path d="M32 82 Q105 92 178 82 Q170 128 105 132 Q40 128 32 82z" fill="url(#wine)" opacity=".92"/>
+      <ellipse cx="105" cy="82" rx="73" ry="9" fill="#e23a52" opacity=".55"/>
+      <!-- bowl -->
+      <path d="M20 70 Q105 84 190 70 Q182 138 105 142 Q28 138 20 70z" fill="url(#glass)" stroke="url(#sv)" stroke-width="2.2"/>
+      <ellipse cx="105" cy="70" rx="85" ry="10" fill="none" stroke="url(#sv)" stroke-width="2.2"/>
+      <!-- stem & foot -->
+      <path d="M100 141 L102 222 M110 141 L108 222" stroke="url(#sv)" stroke-width="2.4" fill="none"/>
+      <ellipse cx="105" cy="228" rx="46" ry="8" fill="url(#glass)" stroke="url(#sv)" stroke-width="2.2"/>
+      <!-- cherry pick -->
+      <path d="M128 92 L170 34" stroke="url(#sv)" stroke-width="2.4"/>
+      <circle cx="171" cy="32" r="5" fill="url(#sv)"/>
+      <path d="M140 72 Q150 46 168 40" stroke="#6b1a12" stroke-width="2" fill="none"/>
+      <circle cx="140" cy="78" r="12" fill="url(#cherry)"/>
+      <circle cx="122" cy="82" r="11" fill="url(#cherry)"/>
+      <circle cx="136" cy="73" r="3" fill="#fff" opacity=".7"/>
+      <!-- bubbles -->
+      <circle class="bubble" cx="70" cy="118" r="2" fill="#fff" opacity=".8" style="animation-delay:.2s"/>
+      <circle class="bubble" cx="92" cy="124" r="1.5" fill="#fff" style="animation-delay:1.1s"/>
+      <circle class="bubble" cx="112" cy="120" r="2.2" fill="#fff" style="animation-delay:2s"/>
+      <circle class="bubble" cx="80" cy="110" r="1.3" fill="#fff" style="animation-delay:2.7s"/>
+      <circle class="bubble" cx="150" cy="112" r="1.6" fill="#fff" style="animation-delay:1.6s"/>
+    </svg>
+
+    <div class="when reveal" data-ev="heroWhen">12.22 TUE · 7PM</div>
+    <div class="where reveal" data-ev="heroWhere">at Binders, Seoul</div>
+
+    <div class="scroll-hint">SCROLL<span></span></div>
+  </section>
+
+  <!-- ===== INVITE ===== -->
+  <section class="invite">
+    <div class="eyebrow reveal">You're Invited</div>
+    <div class="script reveal">Merry &amp; Bright</div>
+    <h2 class="reveal" data-ev="inviteTitle">SWEC 크리스마스 파티에<br>초대합니다!</h2>
+    <p class="reveal" data-ev="inviteBody">한 해의 끝, 가장 반짝이는 밤.<br>올해 SWEC에서 가장 사랑받았던 술들과<br>크리스마스 파티 푸드를 한 테이블에 모았어요.</p>
+
+    <div class="ticket reveal">
+      <div class="row"><b>DATE</b><span data-ev="ticketDate">12.22 (화) 오후 7시</span></div>
+      <div class="row"><b>PLACE</b><span data-ev="ticketPlace">바인더스</span></div>
+      <div class="row"><b>FEE</b><span data-ev="ticketFee">50,000원</span></div>
+    </div>
+  </section>
+
+  <!-- ===== ABOUT ===== -->
+  <section class="about">
+    <div class="eyebrow reveal">About Us</div>
+    <div class="logo silver-text reveal">SWEC</div>
+    <div class="script reveal">a private community</div>
+    <p class="reveal"><strong>SWEC는 서울에서 위스키를 즐기는 사람들의 모임이에요.</strong><br>
+      와인, 전통주 등 다양한 컨셉으로 모임을 여는<br>프라이빗 커뮤니티입니다.</p>
+    <div class="chips reveal">
+      <span class="chip on">Whisky</span><span class="chip">Wine</span><span class="chip">전통주</span><span class="chip">Private</span>
+    </div>
+    <div class="newbie reveal">
+      <b>FIRST TIME?</b>
+      SWEC가 처음이어도 괜찮아요.<br>위스키를 잘 몰라도, 혼자 와도 충분히 즐길 수 있도록<br>편안한 자리로 준비했어요.
+    </div>
+  </section>
+
+  <!-- ===== DETAILS ===== -->
+  <section class="details" id="details">
+    <div class="sleigh-layer" id="sleighLayer">
+      <!-- 실버 산타 & 루돌프 실루엣 (흐릿한 형체) -->
+      <svg class="sleigh" id="sleigh" viewBox="0 0 260 110" aria-hidden="true">
+        <defs><linearGradient id="svd" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#d9dbdf"/><stop offset=".5" stop-color="#8d9096"/><stop offset="1" stop-color="#b9bcc2"/></linearGradient></defs>
+        <g fill="url(#svd)" stroke="none">
+          <!-- 루돌프 1 -->
+          <path d="M196 52c6-2 12-1 16 2l6-2 3-9-4 1 2-6-4 3-1-7-2 8-3-5 1 9-4 4c-5-2-10-1-14 2l-14 2c-4 0-6 3-6 6l-6 12 3 1 6-9 2 1-2 12 3 0 3-11 12-1 6 10 3-1-5-11c5-2 8-6 8-9z"/>
+          <!-- 루돌프 2 -->
+          <path d="M148 64c5-2 10-1 14 2l5-2 3-8-4 1 2-5-4 2-1-6-2 7-3-4 1 8-4 3c-4-2-9-1-12 1l-13 2c-4 0-6 3-6 6l-5 11 3 1 5-8 2 1-2 11 3 0 3-10 11-1 5 9 3-1-4-10c4-2 7-5 7-8z"/>
+          <!-- 고삐 -->
+          <path d="M60 78 Q110 60 186 56" stroke="url(#sv)" stroke-width="1.2" fill="none"/>
+          <!-- 썰매 -->
+          <path d="M18 72c0-8 6-14 14-14h30c6 0 9 4 9 9v12H26c-5 0-8-3-8-7z"/>
+          <path d="M10 88h62c8 0 12-4 14-9l2 1c-2 7-8 11-16 11H14c-4 0-6-1-6-3z"/>
+          <path d="M28 79v9M60 79v9" stroke="url(#sv)" stroke-width="2"/>
+          <!-- 산타 -->
+          <circle cx="42" cy="44" r="7"/>
+          <path d="M36 40l10-12 6 8z"/>
+          <path d="M32 58c0-7 4-12 10-12s11 5 11 12z"/>
+          <!-- 선물 자루 -->
+          <path d="M20 58c-4-8 0-16 8-16 3 0 5 2 6 4l-2 12z"/>
+        </g>
+      </svg>
+    </div>
+
+    <div class="eyebrow reveal">The Details</div>
+    <div class="script reveal">White Christmas</div>
+    <h2 class="reveal">이번 모임 상세 안내</h2>
+
+    <div class="info">
+      <div class="card reveal"><div class="k">DATE</div><div class="v" data-ev="detailDate">2026년 12월 22일 (화)<small>오후 7시 시작</small></div></div>
+      <div class="card reveal"><div class="k">PLACE</div><div class="v" data-ev="detailPlace">바인더스<small>상세 위치는 오픈채팅방에서 안내드려요</small></div></div>
+      <div class="card reveal"><div class="k">FEE</div><div class="v" data-ev="detailFee">1인 5만 원<small>신청 완료 후 안내되는 계좌로 입금해주세요</small></div></div>
+    </div>
+
+    <div class="menu reveal">
+      <div class="script">On the Table</div>
+      <ul data-ev="menuList">
+        <li>1년 동안 가장 인기가 좋았던 와인</li>
+        <li>1년 동안 가장 인기가 좋았던 위스키</li>
+        <li>크리스마스 파티 푸드</li>
+      </ul>
+      <p data-ev="menuNote">SWEC의 2026년 베스트를 한 자리에서 즐기는 밤이에요.</p>
+    </div>
+
+    <div class="friend reveal">
+      <h3>🎁 친구와 함께 신청 가능해요</h3>
+      <p>함께 오고 싶은 친구가 있다면 이 페이지 링크를 공유해주세요.<br><em>친구도 반드시 링크에 들어와 하단 신청폼을 직접 작성해야</em> 참석이 확정됩니다.</p>
+      <button class="share-btn" type="button" id="shareBtn">친구에게 링크 공유하기</button>
+    </div>
+  </section>
+
+  <!-- ===== APPLY ===== -->
+  <section class="apply" id="apply">
+    <div class="eyebrow reveal">RSVP</div>
+    <div class="script reveal">Join the Party</div>
+    <h2 class="reveal">참석 신청</h2>
+    <p class="lead reveal">아래 정보를 입력해주시면 입금 계좌와<br>오픈채팅방 링크를 바로 안내드려요.</p>
+
+    <form id="form" novalidate>
+      <div class="field" data-f="name">
+        <label for="name">이름<span class="req">*</span></label>
+        <input id="name" name="name" type="text" autocomplete="name" placeholder="성함을 입력해주세요" maxlength="30">
+        <div class="msg">이름을 입력해주세요.</div>
+      </div>
+      <div class="field" data-f="phone">
+        <label for="phone">전화번호<span class="req">*</span></label>
+        <input id="phone" name="phone" type="tel" inputmode="numeric" autocomplete="tel" placeholder="010-0000-0000" maxlength="13">
+        <div class="msg">전화번호를 정확히 입력해주세요.</div>
+      </div>
+      <div class="field" data-f="instagram">
+        <label for="instagram">인스타그램 ID<span class="req">*</span></label>
+        <input id="instagram" name="instagram" type="text" autocapitalize="off" autocorrect="off" spellcheck="false" placeholder="@your_id" maxlength="40">
+        <div class="hint">반드시 <a href="https://www.instagram.com/swec_official/" target="_blank" rel="noopener">@swec_official</a> 을 팔로우해주세요!</div>
+        <div class="msg">인스타그램 ID를 입력해주세요.</div>
+      </div>
+      <div class="field" data-f="referrer">
+        <label for="referrer">추천인<span class="opt">(선택)</span></label>
+        <input id="referrer" name="referrer" type="text" placeholder="추천해준 분의 이름" maxlength="30">
+      </div>
+      <label class="agree" id="agreeWrap">
+        <input type="checkbox" id="agree">
+        <span>모임 운영(참석 확인·안내 연락)을 위해 이름, 전화번호, 인스타그램 ID를 수집하며, 모임 종료 후 운영 목적 외에는 사용하지 않습니다. 이에 동의합니다. (필수)</span>
+      </label>
+      <button class="submit" type="submit" id="submitBtn">신청 완료하기</button>
+      <div class="form-error" id="formError"></div>
+    </form>
+  </section>
+
+  <!-- ===== NOTICE ===== -->
+  <section class="notice">
+    <h3>NOTICE</h3>
+    <ul data-ev="noticeList">
+      <li>신청 후 안내되는 계좌로 입금을 완료해야 참석이 확정됩니다.</li>
+      <li>입금 후 오픈채팅방에 입장해주세요. 상세 공지는 오픈채팅방에서 안내드립니다.</li>
+      <li>환불 기준: 모임 7일 전까지 100% / 3일 전까지 70% / 2일 전~당일 환불 불가</li>
+      <li>멤버·참석자에게 불쾌감을 줄 경우 참석 제한 및 멤버 자격이 소실될 수 있습니다.</li>
+      <li>만 19세 이상만 참석 가능합니다.</li>
+    </ul>
+    <div class="footer">
+      <div class="script">Merry Christmas</div>
+      <a href="https://www.instagram.com/swec_official/" target="_blank" rel="noopener">@SWEC_OFFICIAL</a>
+      <small>© SWEC 2026</small>
+    </div>
+  </section>
+</main>
+
+<!-- 하단 고정 버튼 -->
+<div class="cta" id="cta"><a href="#apply"><span>지금 신청하기</span><span class="dday" id="dday">D-00</span></a></div>
+
+<!-- 신청 완료 모달 -->
+<div class="modal" id="modal" role="dialog" aria-modal="true" aria-labelledby="doneTitle">
+  <div class="sheet">
+    <div class="script">Thank you</div>
+    <h3 id="doneTitle">감사합니다.<br>신청 완료되었습니다!</h3>
+    <div class="box">
+      <b>STEP 1 · 입금 계좌</b>
+      <div class="acct">
+        <span id="acctText">은행 계좌번호<small>예금주</small></span>
+        <button class="copy" type="button" id="copyBtn">복사</button>
+      </div>
+    </div>
+    <div class="step">입금 후 오픈채팅방에 입장해주세요!</div>
+    <a class="kakao" id="kakaoLink" href="#" target="_blank" rel="noopener">STEP 2 · 오픈채팅방 입장하기</a>
+    <button class="close" type="button" id="closeBtn">닫기</button>
+  </div>
+</div>
+<div class="toast" id="toast"></div>
+
+<script>
+/* =========================================================
+   ★ 모임마다 여기만 바꾸세요 ★
+   ========================================================= */
+const EVENT = {
+  // 신청 마감 기준이 되는 모임 시작 시각 (한국시간)
+  date: '2026-12-22T19:00:00+09:00',
+
+  // 구글 Apps Script 웹앱 URL (README의 순서대로 배포 후 붙여넣기)
+  scriptUrl: '',
+
+  // 시트에 함께 기록될 모임 이름
+  eventName: '2026 SWEC 크리스마스 파티',
+
+  // 입금 계좌
+  bank: '토스뱅크 1001-3554-0558',
+  holder: '이수현',
+
+  // 오픈채팅방 링크
+  kakaoUrl: 'https://open.kakao.com/o/gdzXz6Zi'
+};
+</script>
+
+<script>
+(() => {
+  const $ = s => document.querySelector(s);
+  const reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+  /* ---------- D-day ---------- */
+  function dday(){
+    const kstNow = new Date(Date.now() + 9*3600e3);
+    const today = Date.UTC(kstNow.getUTCFullYear(), kstNow.getUTCMonth(), kstNow.getUTCDate());
+    const ev = new Date(new Date(EVENT.date).getTime() + 9*3600e3);
+    const evDay = Date.UTC(ev.getUTCFullYear(), ev.getUTCMonth(), ev.getUTCDate());
+    const d = Math.round((evDay - today) / 864e5);
+    $('#dday').textContent = d > 0 ? 'D-' + String(d).padStart(2,'0') : d === 0 ? 'D-DAY' : 'CLOSED';
+  }
+  dday();
+
+  /* ---------- 모달 정보 ---------- */
+  $('#acctText').innerHTML = EVENT.bank + '<small>예금주 ' + EVENT.holder + ' · 50,000원</small>';
+  $('#kakaoLink').href = EVENT.kakaoUrl;
+
+  /* ---------- 등장 애니메이션 ---------- */
+  const io = new IntersectionObserver(es => es.forEach(e => { if (e.isIntersecting){ e.target.classList.add('in'); io.unobserve(e.target);} }), {threshold:.15});
+  document.querySelectorAll('.reveal').forEach(el => io.observe(el));
+
+  /* ---------- 하단 CTA: 신청폼 근처에서 숨김 ---------- */
+  const cta = $('#cta');
+  const applyIO = new IntersectionObserver(([e]) => cta.classList.toggle('hide', e.isIntersecting), {rootMargin:'0px 0px -20% 0px'});
+  applyIO.observe($('#apply'));
+  const notice = document.querySelector('.notice');
+  const noticeIO = new IntersectionObserver(([e]) => { if (e.isIntersecting) cta.classList.add('hide'); });
+  noticeIO.observe(notice);
+
+  /* ---------- 반짝이는 트리 참 배치 ---------- */
+  const icons = ['i-star','i-spark','i-bauble','i-tree','i-icicle','i-bell','i-spark','i-star'];
+  function scatter(section, n){
+    for (let i = 0; i < n; i++){
+      const icon = icons[Math.floor(Math.random()*icons.length)];
+      const el = document.createElement('div');
+      const size = icon === 'i-spark' ? 10 + Math.random()*10 : 14 + Math.random()*14;
+      el.className = 'charm' + (Math.random() < .22 ? ' red' : '');
+      const edge = Math.random() < .5 ? 2 + Math.random()*16 : 82 + Math.random()*14;
+      el.style.cssText = `left:${edge}%;top:${4 + Math.random()*90}%;width:${size}px;height:${icon==='i-icicle'?size*2:size}px;--d:${2.4+Math.random()*2.6}s;--delay:${-Math.random()*4}s`;
+      el.innerHTML = `<svg><use href="#${icon}"/></svg>`;
+      section.appendChild(el);
+    }
+    for (let i = 0; i < Math.round(n*1.4); i++){
+      const g = document.createElement('div');
+      g.className = 'glint';
+      g.style.cssText = `left:${Math.random()*100}%;top:${Math.random()*100}%;--d:${1.6+Math.random()*2.4}s;--delay:${-Math.random()*3}s`;
+      section.appendChild(g);
+    }
+  }
+  scatter($('.hero'), 12);
+  scatter($('.invite'), 6);
+  scatter($('.about'), 6);
+  scatter($('.details'), 9);
+  scatter($('.apply'), 6);
+
+  /* ---------- 눈 ---------- */
+  const sc = $('#snow'), sx = sc.getContext('2d');
+  let W, H, flakes = [];
+  const DPR = Math.min(devicePixelRatio || 1, 2);
+  function resize(){
+    W = innerWidth; H = innerHeight;
+    sc.width = W*DPR; sc.height = H*DPR; sx.setTransform(DPR,0,0,DPR,0,0);
+    const n = Math.round(Math.min(W,480) / 480 * (reduce ? 25 : 90));
+    flakes = Array.from({length:n}, () => mk(true));
+  }
+  function mk(any){
+    const r = Math.random()*2.4 + .6;
+    return {x:Math.random()*W, y:any ? Math.random()*H : -10, r, s:r*.35 + .25, w:Math.random()*Math.PI*2, a:.35 + Math.random()*.55, blur:r > 2.3};
+  }
+  resize(); addEventListener('resize', resize);
+  (function snow(){
+    sx.clearRect(0,0,W,H);
+    for (const f of flakes){
+      f.y += f.s; f.w += .012; f.x += Math.sin(f.w)*.35;
+      if (f.y > H + 10){ Object.assign(f, mk(false)); }
+      sx.beginPath();
+      sx.fillStyle = `rgba(255,255,255,${f.a})`;
+      sx.shadowColor = 'rgba(255,255,255,.8)'; sx.shadowBlur = f.blur ? 6 : 2;
+      sx.arc(f.x, f.y, f.r, 0, Math.PI*2); sx.fill();
+    }
+    requestAnimationFrame(snow);
+  })();
+
+  /* ---------- 산타 & 루돌프 비행 (상세 섹션 진입 시) ---------- */
+  const details = $('#details'), sleigh = $('#sleigh'), layer = $('#sleighLayer');
+  let flying = false, inDetails = false, trailTimer = null;
+  function fly(){
+    if (flying || reduce) return;
+    flying = true;
+    layer.style.setProperty('--w', details.clientWidth + 'px');
+    layer.style.setProperty('--h', details.clientHeight + 'px');
+    sleigh.style.setProperty('--w', details.clientWidth + 'px');
+    sleigh.style.setProperty('--h', details.clientHeight + 'px');
+    sleigh.classList.remove('fly'); void sleigh.offsetWidth; sleigh.classList.add('fly');
+    trailTimer = setInterval(() => {
+      const lr = layer.getBoundingClientRect(), r = sleigh.getBoundingClientRect();
+      if (!r.width) return;
+      for (let i = 0; i < 2; i++){
+        const t = document.createElement('div');
+        t.className = 'trail';
+        t.style.left = (r.left - lr.left + r.width*.12 + Math.random()*16) + 'px';
+        t.style.top = (r.top - lr.top + r.height*.75 + Math.random()*16) + 'px';
+        const s = 2 + Math.random()*3; t.style.width = t.style.height = s + 'px';
+        layer.appendChild(t);
+        setTimeout(() => t.remove(), 1800);
+      }
+    }, 90);
+  }
+  sleigh.addEventListener('animationend', () => {
+    clearInterval(trailTimer); flying = false;
+    if (inDetails) setTimeout(() => inDetails && fly(), 2500);
+  });
+  new IntersectionObserver(([e]) => { inDetails = e.isIntersecting; if (inDetails) fly(); }, {threshold:.25}).observe(details);
+
+  /* ---------- 공유 ---------- */
+  function toast(msg){ const t = $('#toast'); t.textContent = msg; t.classList.add('show'); setTimeout(() => t.classList.remove('show'), 1800); }
+  async function copy(text){
+    try { await navigator.clipboard.writeText(text); }
+    catch { const ta = document.createElement('textarea'); ta.value = text; document.body.appendChild(ta); ta.select(); document.execCommand('copy'); ta.remove(); }
+  }
+  $('#shareBtn').addEventListener('click', async () => {
+    const data = {title:'SWEC Christmas Party', text:'SWEC 크리스마스 파티 같이 가요! 링크에서 각자 신청폼을 작성해야 해요 🎄', url:location.href.split('#')[0]};
+    if (navigator.share){ try { await navigator.share(data); return; } catch(e){ if (e.name === 'AbortError') return; } }
+    await copy(data.url); toast('링크가 복사되었어요');
+  });
+  $('#copyBtn').addEventListener('click', async () => { await copy(EVENT.bank.replace(/[^0-9-]/g,'') ); toast('계좌번호가 복사되었어요'); });
+
+  /* ---------- 폼 ---------- */
+  const phone = $('#phone');
+  phone.addEventListener('input', () => {
+    const d = phone.value.replace(/\D/g,'').slice(0,11);
+    phone.value = d.length < 4 ? d : d.length < 8 ? d.slice(0,3)+'-'+d.slice(3) : d.slice(0,3)+'-'+d.slice(3,d.length-4)+'-'+d.slice(-4);
+  });
+  const ig = $('#instagram');
+  ig.addEventListener('blur', () => { const v = ig.value.trim().replace(/^@+/,''); ig.value = v ? '@' + v : ''; });
+
+  const form = $('#form');
+  function setErr(name, bad){ form.querySelector(`[data-f="${name}"]`).classList.toggle('err', bad); return !bad; }
+  form.addEventListener('submit', async e => {
+    e.preventDefault();
+    $('#formError').textContent = '';
+    const name = $('#name').value.trim();
+    const tel = phone.value.replace(/\D/g,'');
+    const insta = ig.value.trim().replace(/^@+/,'');
+    const ref = $('#referrer').value.trim();
+    let ok = true;
+    ok = setErr('name', !name) && ok;
+    ok = setErr('phone', !/^01\d{8,9}$/.test(tel)) && ok;
+    ok = setErr('instagram', !/^[A-Za-z0-9._]{1,30}$/.test(insta)) && ok;
+    const agreed = $('#agree').checked;
+    $('#agreeWrap').classList.toggle('err', !agreed);
+    if (!ok || !agreed){ $('#formError').textContent = !ok ? '입력 내용을 확인해주세요.' : '개인정보 수집에 동의해주세요.'; return; }
+
+    if (!EVENT.scriptUrl){ $('#formError').textContent = '신청 접수 준비 중입니다. 잠시 후 다시 시도해주세요.'; return; }
+
+    const btn = $('#submitBtn'); btn.disabled = true; btn.textContent = '신청 중...';
+    try {
+      await fetch(EVENT.scriptUrl, {
+        method:'POST', mode:'no-cors',
+        headers:{'Content-Type':'text/plain;charset=utf-8'},
+        body: JSON.stringify({event:EVENT.eventName, name, phone:phone.value, instagram:'@'+insta, referrer:ref, source:'웹 상세페이지'})
+      });
+      form.reset();
+      openDone();
+    } catch(err){
+      $('#formError').textContent = '네트워크 오류가 발생했어요. 다시 시도해주세요.';
+    } finally {
+      btn.disabled = false; btn.textContent = '신청 완료하기';
+    }
+  });
+
+  /* ---------- 완료 모달 + 파티 스프링클 ---------- */
+  const modal = $('#modal');
+  function openDone(){ modal.classList.add('open'); cta.classList.add('hide'); burst(); }
+  $('#closeBtn').addEventListener('click', () => modal.classList.remove('open'));
+  modal.addEventListener('click', e => { if (e.target === modal) modal.classList.remove('open'); });
+
+  const cc = $('#confetti'), cx = cc.getContext('2d');
+  let parts = [], running = false;
+  const COLORS = ['#ffffff','#e9eaec','#b9bcc2','#8d9096','#c41f37','#8f1224','#ff8a9a','#f7f5f2'];
+  function burst(){
+    cc.width = innerWidth*DPR; cc.height = innerHeight*DPR; cx.setTransform(DPR,0,0,DPR,0,0);
+    const n = reduce ? 40 : 170;
+    for (let i = 0; i < n; i++){
+      const fromLeft = i % 2 === 0;
+      const ang = (fromLeft ? -60 : -120) * Math.PI/180 + (Math.random()-.5)*.9;
+      const sp = 9 + Math.random()*9;
+      parts.push({
+        x: fromLeft ? -10 : innerWidth + 10, y: innerHeight*.72,
+        vx: Math.cos(ang)*sp, vy: Math.sin(ang)*sp,
+        w: 5 + Math.random()*6, h: 3 + Math.random()*4,
+        rot: Math.random()*6, vr: (Math.random()-.5)*.35,
+        c: COLORS[Math.floor(Math.random()*COLORS.length)],
+        shape: Math.random() < .25 ? 'star' : Math.random() < .5 ? 'circle' : 'rect',
+        life: 0
+      });
+    }
+    if (!running){ running = true; requestAnimationFrame(tick); }
+  }
+  function star(x,y,r){
+    cx.beginPath();
+    for (let i = 0; i < 8; i++){ const a = i*Math.PI/4, rr = i%2 ? r*.4 : r; cx.lineTo(x+Math.cos(a)*rr, y+Math.sin(a)*rr); }
+    cx.closePath(); cx.fill();
+  }
+  function tick(){
+    cx.clearRect(0,0,innerWidth,innerHeight);
+    parts = parts.filter(p => p.y < innerHeight + 30 && p.life < 420);
+    for (const p of parts){
+      p.life++; p.vy += .22; p.vx *= .985; p.vy *= .985;
+      p.x += p.vx + Math.sin(p.life*.06)*.6; p.y += p.vy; p.rot += p.vr;
+      cx.save(); cx.translate(p.x,p.y); cx.rotate(p.rot); cx.fillStyle = p.c;
+      if (p.shape === 'rect') cx.fillRect(-p.w/2,-p.h/2,p.w,p.h);
+      else if (p.shape === 'circle'){ cx.beginPath(); cx.arc(0,0,p.h/2+.5,0,Math.PI*2); cx.fill(); }
+      else { cx.shadowColor = '#fff'; cx.shadowBlur = 6; star(0,0,p.w*.7); }
+      cx.restore();
+    }
+    if (parts.length) requestAnimationFrame(tick); else { running = false; cx.clearRect(0,0,innerWidth,innerHeight); }
+  }
+})();
+</script>
+</body>
+</html>
