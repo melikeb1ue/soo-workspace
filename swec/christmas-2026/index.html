@@ -40,6 +40,7 @@ body{
   color:var(--white);
   overflow-x:hidden;
   -webkit-font-smoothing:antialiased;
+  word-break:keep-all;
 }
 .page{max-width:480px;margin:0 auto;position:relative;background:var(--black);overflow:hidden;box-shadow:0 0 80px rgba(0,0,0,.6)}
 img,svg{display:block}
@@ -172,7 +173,7 @@ section{position:relative;padding:88px 28px;overflow:hidden}
 .apply .script{font-size:52px;color:#fff;margin-top:10px}
 .apply h2{font-size:21px;font-weight:600;margin-top:12px}
 .apply .lead{font-size:13.5px;color:#bdbdc1;margin-top:10px;line-height:1.7}
-form{margin-top:32px;text-align:left;display:grid;gap:18px}
+form{position:relative;z-index:3;margin-top:32px;text-align:left;display:grid;gap:18px}
 .field label{display:block;font-size:13.5px;font-weight:600;margin-bottom:8px;color:#eee}
 .field label .req{color:#ff6b80;margin-left:3px}
 .field label .opt{color:var(--silver-dark);font-weight:400;font-size:12px;margin-left:4px}
